@@ -1,0 +1,46 @@
+.rodata:0000000000002000 ; ===========================================================================
+.rodata:0000000000002000
+.rodata:0000000000002000 ; Segment type: Pure data
+.rodata:0000000000002000 ; Segment permissions: Read
+.rodata:0000000000002000 _rodata         segment para public 'CONST' use64
+.rodata:0000000000002000                 assume cs:_rodata
+.rodata:0000000000002000                 ;org 2000h
+.rodata:0000000000002000 aPipe_0         db 'pipe',0             ; DATA XREF: LOAD:0000000000000130↑o
+.rodata:0000000000002000                                         ; main+20↑o
+.rodata:0000000000002005 ; const char s[]
+.rodata:0000000000002005 s               db 'dup2',0             ; DATA XREF: main+3D↑o
+.rodata:000000000000200A ; const char s2[]
+.rodata:000000000000200A s2              db '/flag',0            ; DATA XREF: main+57↑o
+.rodata:0000000000002010 aRead_0         db 'read',0             ; DATA XREF: main+E5↑o
+.rodata:0000000000002015                 align 8
+.rodata:0000000000002018 aYnj1aa         db 'YnJ1aA==',0         ; DATA XREF: main+A4↑o
+.rodata:0000000000002021                 align 10h
+.rodata:0000000000002030 unk_2030        db  1Bh                 ; DATA XREF: main+B0↑o
+.rodata:0000000000002031                 db  1Bh
+.rodata:0000000000002032                 db  2Dh ; -
+.rodata:0000000000002033                 db  72h ; r
+.rodata:0000000000002034                 db  35h ; 5
+.rodata:0000000000002035                 db    7
+.rodata:0000000000002036                 db  46h ; F
+.rodata:0000000000002037                 db  7Bh ; {
+.rodata:0000000000002038                 db  1Dh
+.rodata:0000000000002039                 db  31h ; 1
+.rodata:000000000000203A                 db  7Ch ; |
+.rodata:000000000000203B                 db    8
+.rodata:000000000000203C                 db  3Eh ; >
+.rodata:000000000000203D                 db    8
+.rodata:000000000000203E                 db  6Eh ; n
+.rodata:000000000000203F                 db  62h ; b
+.rodata:0000000000002040                 db  0Dh
+.rodata:0000000000002041                 db  26h ; &
+.rodata:0000000000002042                 db  0Fh
+.rodata:0000000000002043                 db  6Eh ; n
+.rodata:0000000000002044                 db  2Ah ; *
+.rodata:0000000000002045                 db    4
+.rodata:0000000000002046                 db  64h ; d
+.rodata:0000000000002047                 db  40h ; @
+.rodata:0000000000002048                 db  53h ; S
+.rodata:0000000000002049                 db  6Eh ; n
+.rodata:000000000000204A                 db    0
+.rodata:000000000000204A _rodata         ends
+.rodata:000000000000204A
